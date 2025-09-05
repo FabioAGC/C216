@@ -1,0 +1,109 @@
+=== Menu de Opções ===
+1. Cadastrar Aluno
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 1
+
+--- Cadastro de Aluno ---
+Digite o nome do aluno: fabio
+Digite o e-mail do aluno: fabio@ges.inatel.com
+Digite o nome do curso (GES, GEA, GEC, GET, GEE): GES
+
+Aluno fabio cadastrado com sucesso!
+Matrícula gerada: GES1
+
+=== Menu de Opções ===
+1. Cadastrar Aluno
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 1
+
+--- Cadastro de Aluno ---
+Digite o nome do aluno: leticia
+Digite o e-mail do aluno: leticia@gec.inatel.br
+Digite o nome do curso (GES, GEA, GEC, GET, GEE): gec
+
+Aluno leticia cadastrado com sucesso!
+Matrícula gerada: GEC1
+
+=== Menu de Opções ===
+1. Cadastrar Aluno
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 1
+
+--- Cadastro de Aluno ---
+Digite o nome do aluno: bezinho
+Digite o e-mail do aluno: bezinho@gec.inatel.br
+Digite o nome do curso (GES, GEA, GEC, GET, GEE): GEC 
+
+Aluno bezinho cadastrado com sucesso!
+Matrícula gerada: GEC2
+
+=== Menu de Opções ===
+1. Cadastrar Aluno
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 2
+
+--- Lista de Alunos ---
+Nome: fabio, E-mail: fabio@ges.inatel.com, Curso: GES, Matrícula: GES1
+Nome: leticia, E-mail: leticia@gec.inatel.br, Curso: GEC, Matrícula: GEC1
+Nome: bezinho, E-mail: bezinho@gec.inatel.br, Curso: GEC, Matrícula: GEC2
+
+
+=== Menu de Opções ===
+1. Cadastrar Aluno
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 3
+
+--- Atualizar Aluno ---
+Digite a matrícula do aluno a ser atualizado: GEC1
+Aluno leticia encontrado. O que você gostaria de atualizar?
+Digite o novo e-mail (deixe em branco para não alterar):
+Digite o novo curso (deixe em branco para não alterar): GES
+Aluno atualizado com sucesso!
+
+=== Menu de Opções ===
+1. Cadastrar Aluno
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 2
+
+--- Lista de Alunos ---
+Nome: fabio, E-mail: fabio@ges.inatel.com, Curso: GES, Matrícula: GES1
+Nome: leticia, E-mail: leticia@gec.inatel.br, Curso: GES, Matrícula: GEC1
+Nome: bezinho, E-mail: bezinho@gec.inatel.br, Curso: GEC, Matrícula: GEC2
+
+=== Menu de Opções ===
+1. Cadastrar Aluno
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção: 4
+
+--- Remover Aluno ---
+Digite a matrícula do aluno a ser removido: GEC2
+Aluno com matrícula GEC2 removido com sucesso!
+
+=== Menu de Opções ===
+1. Cadastrar Aluno
+2. Listar Alunos
+3. Atualizar Aluno
+4. Remover Aluno
+5. Sair
+Escolha uma opção:
